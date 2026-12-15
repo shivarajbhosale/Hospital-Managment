@@ -1,0 +1,35 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f4f6f8; color: #1f2937; }
+h1 { margin-top: 0; }
+.shell { display: flex; min-height: 100vh; }
+.sidebar { width: 220px; background: #0f3d5e; color: #fff; padding: 20px; display: flex; flex-direction: column; }
+.sidebar nav { display: flex; flex-direction: column; gap: 4px; flex: 1; }
+.sidebar a { color: #cfe3f3; text-decoration: none; padding: 8px 10px; border-radius: 6px; }
+.sidebar a.active, .sidebar a:hover { background: #1c5b88; color: #fff; }
+.who small { display: block; opacity: .7; margin-bottom: 8px; }
+.content { flex: 1; padding: 28px; overflow-x: auto; }
+.card { background: #fff; border-radius: 10px; padding: 16px; margin-bottom: 18px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; align-items: center; }
+.full { grid-column: 1 / -1; }
+.stats { display: flex; gap: 16px; flex-wrap: wrap; }
+.stat { min-width: 180px; text-align: center; }
+.stat span { display: block; font-size: 34px; font-weight: 700; color: #1c5b88; }
+input, select { padding: 9px; border: 1px solid #cbd5e1; border-radius: 6px; font: inherit; width: 100%; }
+button { padding: 9px 14px; border: 0; border-radius: 6px; background: #1c5b88; color: #fff; cursor: pointer; font: inherit; }
+button:hover { opacity: .9; }
+button.danger { background: #c0392b; }
+table { width: 100%; background: #fff; border-collapse: collapse; border-radius: 10px; overflow: hidden; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e5e7eb; }
+th { background: #eef2f6; }
+.search { max-width: 360px; margin-bottom: 12px; }
+.filter { display: flex; gap: 8px; align-items: center; margin-bottom: 12px; }
+.filter input { width: auto; }
+.badge { padding: 2px 8px; border-radius: 10px; font-size: 12px; background: #e5e7eb; }
+.badge.SCHEDULED, .badge.PENDING { background: #fef3c7; }
+.badge.COMPLETED, .badge.PAID { background: #d1fae5; }
+.badge.CANCELLED { background: #fee2e2; }
+.error { color: #c0392b; }
+.center { text-align: center; color: #6b7280; }
+.login { min-height: 100vh; display: grid; place-items: center; }
+.login .card { width: 340px; display: flex; flex-direction: column; gap: 12px; }
+.item-row { margin-bottom: 8px; }
